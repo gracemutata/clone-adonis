@@ -1,0 +1,237 @@
+
+<!-- ============ PAGE FEED (APRÈS CONNEXION) ============ -->
+@vite(['resources/css/app.css', 'resources/js/app.js'])
+<div id="feed-page" class="hidden">
+    <div class="feed-container">
+
+        <!-- ===== SIDEBAR GAUCHE ===== -->
+        <nav class="sidebar-left">
+            <div class="sidebar-left-inner">
+                <!-- Logo X -->
+                <a href="#" class="nav-logo" id="nav-logo">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="#e7e9ea">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                </a>
+
+                <!-- Navigation -->
+                <a href="#" class="nav-item active" data-nav="accueil">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="#e7e9ea">
+                        <path d="M12 1.696L.622 8.807l1.06 1.696L3 9.679V19.5C3 20.881 4.119 22 5.5 22h13c1.381 0 2.5-1.119 2.5-2.5V9.679l1.318.824 1.06-1.696L12 1.696zM12 16.5c-1.933 0-3.5-1.567-3.5-3.5s1.567-3.5 3.5-3.5 3.5 1.567 3.5 3.5-1.567 3.5-3.5 3.5z"/>
+                    </svg>
+                    <span>Accueil</span>
+                </a>
+
+                <a href="#" class="nav-item" data-nav="explorer">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="#e7e9ea">
+                        <path d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.824 5.262l4.781 4.781-1.414 1.414-4.781-4.781c-1.447 1.142-3.276 1.824-5.262 1.824-4.694 0-8.5-3.806-8.5-8.5z"/>
+                    </svg>
+                    <span>Explorer</span>
+                </a>
+
+                <a href="#" class="nav-item" data-nav="notifications">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="#e7e9ea">
+                        <path d="M19.993 9.042C19.48 5.017 16.054 2 11.996 2s-7.49 3.021-7.999 7.051L2.866 18H7.1c.463 2.282 2.481 4 4.9 4s4.435-1.718 4.9-4h4.236l-1.143-8.958zM12 20c-1.306 0-2.417-.835-2.829-2h5.658c-.412 1.165-1.523 2-2.829 2zm-6.866-4l.847-6.698C6.364 6.272 8.941 4 11.996 4s5.627 2.268 6.013 5.295L18.858 16H5.134z"/>
+                    </svg>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="#" class="nav-item" data-nav="messages">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="#e7e9ea">
+                        <path d="M1.998 5.5c0-1.381 1.119-2.5 2.5-2.5h15c1.381 0 2.5 1.119 2.5 2.5v13c0 1.381-1.119 2.5-2.5 2.5h-15c-1.381 0-2.5-1.119-2.5-2.5v-13zm2.5-.5c-.276 0-.5.224-.5.5v2.764l8 5.333 8-5.333V5.5c0-.276-.224-.5-.5-.5h-15zm15.5 5.463l-8 5.334-8-5.334V18.5c0 .276.224.5.5.5h15c.276 0 .5-.224.5-.5v-8.037z"/>
+                    </svg>
+                    <span>Messages</span>
+                </a>
+
+                <a href="#" class="nav-item" data-nav="grok">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="#e7e9ea">
+                        <path d="M2.205 7.423L11.745 21h4.241L6.446 7.423H2.205zM18.749 3L14.853 8.434 17.589 12.5l4.789-6.866L18.749 3z"/>
+                    </svg>
+                    <span>Grok</span>
+                </a>
+
+                <a href="#" class="nav-item" data-nav="listes">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="#e7e9ea">
+                        <path d="M3 4.5C3 3.12 4.12 2 5.5 2h13C19.88 2 21 3.12 21 4.5v15c0 1.38-1.12 2.5-2.5 2.5h-13C4.12 22 3 20.88 3 19.5v-15zM5.5 4c-.28 0-.5.22-.5.5v15c0 .28.22.5.5.5h13c.28 0 .5-.22.5-.5v-15c0-.28-.22-.5-.5-.5h-13zM16 10H8V8h8v2zm-8 4h8v-2H8v2zm0 4h5v-2H8v2z"/>
+                    </svg>
+                    <span>Listes</span>
+                </a>
+
+                <a href="#" class="nav-item" data-nav="signets">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="#e7e9ea">
+                        <path d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z"/>
+                    </svg>
+                    <span>Signets</span>
+                </a>
+
+                <a href="#" class="nav-item" data-nav="communautes">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="#e7e9ea">
+                        <path d="M7.501 4.001c-1.963 0-3.556 1.593-3.556 3.556s1.593 3.556 3.556 3.556 3.556-1.593 3.556-3.556-1.593-3.556-3.556-3.556zm-1.556 3.556c0-.859.697-1.556 1.556-1.556s1.556.697 1.556 1.556-.697 1.556-1.556 1.556-1.556-.697-1.556-1.556zm9.554-3.556c-1.963 0-3.556 1.593-3.556 3.556s1.593 3.556 3.556 3.556 3.556-1.593 3.556-3.556-1.593-3.556-3.556-3.556zm-1.556 3.556c0-.859.697-1.556 1.556-1.556s1.556.697 1.556 1.556-.697 1.556-1.556 1.556-1.556-.697-1.556-1.556zM7.501 13.001c-2.755 0-4.986 2.231-4.986 4.986v1.514h9.972v-1.514c0-2.755-2.231-4.986-4.986-4.986zm-2.986 4.986c0-1.65 1.336-2.986 2.986-2.986s2.986 1.336 2.986 2.986H4.515zm11.984-4.986c-1.232 0-2.373.45-3.246 1.194.834.907 1.392 2.07 1.54 3.356l.035.436h4.657v-1.514c0-1.909-1.547-3.472-3.472-3.472h-.514v-.001.001z"/>
+                    </svg>
+                    <span>Communautés</span>
+                </a>
+
+                <a href="#" class="nav-item" data-nav="premium">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="#e7e9ea">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                    <span>Premium</span>
+                </a>
+
+                <a href="#" class="nav-item" data-nav="profil">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="#e7e9ea">
+                        <path d="M5.651 19h12.698c-.337-1.8-1.023-3.21-1.945-4.19C15.318 13.65 13.838 13 12 13s-3.317.65-4.404 1.81c-.922.98-1.608 2.39-1.945 4.19zm.486-5.56C7.627 11.85 9.648 11 12 11s4.373.85 5.863 2.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H3.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46zM12 4c-1.105 0-2 .9-2 2s.895 2 2 2 2-.9 2-2-.895-2-2-2zM8 6c0-2.21 1.791-4 4-4s4 1.79 4 4-1.791 4-4 4-4-1.79-4-4z"/>
+                    </svg>
+                    <span>Profil</span>
+                </a>
+
+                <a href="#" class="nav-item" data-nav="plus">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="#e7e9ea">
+                        <path d="M3.75 12c0-4.56 3.69-8.25 8.25-8.25s8.25 3.69 8.25 8.25-3.69 8.25-8.25 8.25S3.75 16.56 3.75 12zM12 1.75C6.34 1.75 1.75 6.34 1.75 12S6.34 22.25 12 22.25 22.25 17.66 22.25 12 17.66 1.75 12 1.75zM8.75 12c0 .69-.56 1.25-1.25 1.25S6.25 12.69 6.25 12s.56-1.25 1.25-1.25 1.25.56 1.25 1.25zm4.5 0c0 .69-.56 1.25-1.25 1.25s-1.25-.56-1.25-1.25.56-1.25 1.25-1.25 1.25.56 1.25 1.25zm4.5 0c0 .69-.56 1.25-1.25 1.25s-1.25-.56-1.25-1.25.56-1.25 1.25-1.25 1.25.56 1.25 1.25z"/>
+                    </svg>
+                    <span>Plus</span>
+                </a>
+
+                <!-- Bouton Poster -->
+                <button class="btn-poster" id="btn-poster-sidebar">
+                    Poster
+                </button>
+
+                <!-- Profil utilisateur -->
+                <div class="nav-user" id="nav-user-profile">
+                    <div class="avatar-circle" id="nav-avatar">U</div>
+                    <div class="nav-user-info">
+                        <span class="nav-user-name" id="nav-user-name">Utilisateur</span>
+                        <span class="nav-user-handle" id="nav-user-handle">@utilisateur</span>
+                    </div>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="#e7e9ea">
+                        <path d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"/>
+                    </svg>
+                </div>
+            </div>
+        </nav>
+
+        <!-- ===== FEED CENTRAL ===== -->
+        <main class="feed-main">
+            <!-- Header avec tabs -->
+            <div class="feed-header">
+                <div class="feed-tabs">
+                    <button class="feed-tab active" data-tab="pour-vous">
+                        <span>Pour vous</span>
+                        <div class="tab-indicator"></div>
+                    </button>
+                    <button class="feed-tab" data-tab="abonnements">
+                        <span>Abonnements</span>
+                        <div class="tab-indicator"></div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Zone de composition -->
+            <div class="compose-box">
+                <div class="avatar-circle compose-avatar" id="compose-avatar">U</div>
+                <div class="compose-area">
+                    <div class="compose-input" contenteditable="true" id="compose-input" data-placeholder="Quoi de neuf ?!"></div>
+                    <div class="compose-bottom">
+                        <div class="compose-tools">
+                            <!-- Image -->
+                            <button class="tool-btn" title="Média">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0">
+                                    <path d="M3 5.5C3 4.119 4.119 3 5.5 3h13C19.881 3 21 4.119 21 5.5v13c0 1.381-1.119 2.5-2.5 2.5h-13C4.119 21 3 19.881 3 18.5v-13zM5.5 5c-.276 0-.5.224-.5.5v9.086l3-3 3 3 5-5 3 3V5.5c0-.276-.224-.5-.5-.5h-13zM19 15.414l-3-3-5 5-3-3-3 3V18.5c0 .276.224.5.5.5h13c.276 0 .5-.224.5-.5v-3.086zM9.75 7C8.784 7 8 7.784 8 8.75s.784 1.75 1.75 1.75 1.75-.784 1.75-1.75S10.716 7 9.75 7z"/>
+                                </svg>
+                            </button>
+                            <!-- GIF -->
+                            <button class="tool-btn" title="GIF">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0">
+                                    <path d="M3 5.5C3 4.119 4.12 3 5.5 3h13C19.88 3 21 4.119 21 5.5v13c0 1.381-1.12 2.5-2.5 2.5h-13C4.12 21 3 19.881 3 18.5v-13zM5.5 5c-.28 0-.5.224-.5.5v13c0 .276.22.5.5.5h13c.28 0 .5-.224.5-.5v-13c0-.276-.22-.5-.5-.5h-13zM18 10.711V9.25h-3.74v5.5h1.44v-1.719h1.7V11.57h-1.7v-.859H18zM11.79 9.25h1.44v5.5h-1.44v-5.5zm-3.07 1.375c.34 0 .77.172 1.02.43l1.03-.86c-.51-.601-1.28-.945-2.05-.945C7.19 9.25 6 10.453 6 12s1.19 2.75 2.72 2.75c.85 0 1.54-.344 2.05-.945v-2.149H8.38v1.032H9.4v.515c-.17.086-.44.172-.68.172-.93 0-1.37-.773-1.37-1.375S7.79 10.625 8.72 10.625z"/>
+                                </svg>
+                            </button>
+                            <!-- Sondage -->
+                            <button class="tool-btn" title="Sondage">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0">
+                                    <path d="M6 5c-1.1 0-2 .895-2 2s.9 2 2 2 2-.895 2-2-.9-2-2-2zM2 7c0-2.209 1.79-4 4-4s4 1.791 4 4-1.79 4-4 4-4-1.791-4-4zm20 1H12V6h10v2zM6 15c-1.1 0-2 .895-2 2s.9 2 2 2 2-.895 2-2-.9-2-2-2zm-4 2c0-2.209 1.79-4 4-4s4 1.791 4 4-1.79 4-4 4-4-1.791-4-4zm20 1H12v-2h10v2z"/>
+                                </svg>
+                            </button>
+                            <!-- Emoji -->
+                            <button class="tool-btn" title="Emoji">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0">
+                                    <path d="M8 9.5C8 8.119 8.672 7 9.5 7S11 8.119 11 9.5 10.328 12 9.5 12 8 10.881 8 9.5zm6.5 2.5c.828 0 1.5-1.119 1.5-2.5S15.328 7 14.5 7 13 8.119 13 9.5s.672 2.5 1.5 2.5zM12 16c-2.224 0-3.021-2.227-3.051-2.316l-1.897.633c.05.15 1.271 3.684 4.949 3.684s4.898-3.533 4.949-3.684l-1.896-.638c-.033.095-.83 2.322-3.054 2.322zm10.25-4.001c0 5.66-4.59 10.25-10.25 10.25S1.75 17.66 1.75 12 6.34 1.75 12 1.75 22.25 6.34 22.25 12zM20.25 12c0-4.558-3.693-8.25-8.25-8.25S3.75 7.442 3.75 12s3.693 8.25 8.25 8.25 8.25-3.692 8.25-8.25z"/>
+                                </svg>
+                            </button>
+                            <!-- Planifier -->
+                            <button class="tool-btn" title="Planifier">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0">
+                                    <path d="M6 3V2h2v1h6V2h2v1h1.5C18.88 3 20 4.119 20 5.5v13c0 1.381-1.12 2.5-2.5 2.5h-11C5.12 21 4 19.881 4 18.5v-13C4 4.119 5.12 3 6.5 3H6zm0 2h-.5c-.28 0-.5.224-.5.5v13c0 .276.22.5.5.5h11c.28 0 .5-.224.5-.5v-13c0-.276-.22-.5-.5-.5H16v1h-2V5H8v1H6V5zm1.5 6c0-.276.22-.5.5-.5h8c.28 0 .5.224.5.5s-.22.5-.5.5H8c-.28 0-.5-.224-.5-.5zm0 4c0-.276.22-.5.5-.5h4c.28 0 .5.224.5.5s-.22.5-.5.5H8c-.28 0-.5-.224-.5-.5z"/>
+                                </svg>
+                            </button>
+                            <!-- Localisation -->
+                            <button class="tool-btn" title="Localisation">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0">
+                                    <path d="M12 7c-1.93 0-3.5 1.57-3.5 3.5S10.07 14 12 14s3.5-1.57 3.5-3.5S13.93 7 12 7zm0 5c-.827 0-1.5-.673-1.5-1.5S11.173 9 12 9s1.5.673 1.5 1.5S12.827 12 12 12zm0-10c-4.687 0-8.5 3.813-8.5 8.5 0 5.967 7.621 11.116 7.945 11.332l.555.37.555-.37c.324-.216 7.945-5.365 7.945-11.332C20.5 5.813 16.687 2 12 2zm0 17.77c-1.665-1.241-6.5-5.196-6.5-9.27C5.5 6.916 8.416 4 12 4s6.5 2.916 6.5 6.5c0 4.073-4.835 8.028-6.5 9.27z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <button class="btn-poster-small disabled" id="btn-poster-compose" disabled>
+                            Poster
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feed-separator"></div>
+
+            <!-- Container des tweets -->
+            <div id="tweets-container"></div>
+
+            <!-- Loader -->
+            <div class="feed-loader" id="feed-loader">
+                <div class="spinner"></div>
+            </div>
+        </main>
+
+        <!-- ===== SIDEBAR DROITE ===== -->
+        <aside class="sidebar-right">
+            <div class="sidebar-right-inner">
+                <!-- Recherche -->
+                <div class="search-wrapper">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="#71767b" class="search-icon">
+                        <path d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.824 5.262l4.781 4.781-1.414 1.414-4.781-4.781c-1.447 1.142-3.276 1.824-5.262 1.824-4.694 0-8.5-3.806-8.5-8.5z"/>
+                    </svg>
+                    <input type="text" class="search-input" id="search-input" placeholder="Rechercher">
+                </div>
+
+                <!-- Card Premium -->
+                <div class="sidebar-card">
+                    <h3 class="card-title">Abonnez‑vous à Premium</h3>
+                    <p class="card-desc">Abonnez‑vous pour débloquer de nouvelles fonctionnalités et, si vous êtes éligible, recevoir une part des revenus publicitaires.</p>
+                    <button class="btn-blue-small">S'abonner</button>
+                </div>
+
+                <!-- Tendances -->
+                <div class="sidebar-card" id="trends-card">
+                    <h3 class="card-title">Tendances pour vous</h3>
+                    <div id="trends-container"></div>
+                    <a href="#" class="card-show-more">Voir plus</a>
+                </div>
+
+                <!-- Suggestions -->
+                <div class="sidebar-card" id="suggestions-card">
+                    <h3 class="card-title">Suggestions</h3>
+                    <div id="suggestions-container"></div>
+                    <a href="#" class="card-show-more">Voir plus</a>
+                </div>
+
+                <!-- Footer sidebar -->
+                <nav class="sidebar-footer-links">
+                    <a href="#">Conditions d'utilisation</a>
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">Politique relative aux cookies</a>
+                    <a href="#">Accessibilité</a>
+                    <a href="#">Informations sur les publicités</a>
+                    <a href="#">Plus</a>
+                    <span>© 2025 X Corp.</span>
+                </nav>
+            </div>
+        </aside>
+    </div>
+</div>

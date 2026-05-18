@@ -1,0 +1,129 @@
+ <!-- ============ MODAL INSCRIPTION ============ -->
+<div class="modal-overlay" id="modal-inscription">
+    <div class="modal-content">
+        <button class="modal-close" id="modal-close-inscription">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="#e7e9ea">
+                <path d="M10.59 12L4.54 5.96l1.42-1.42L12 10.59l6.04-6.05 1.42 1.42L13.41 12l6.05 6.04-1.42 1.42L12 13.41l-6.04 6.05-1.42-1.42L10.59 12z"/>
+            </svg>
+        </button>
+
+        <div style="display:flex; justify-content:center; margin-bottom:24px;">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="#e7e9ea">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+        </div>
+
+        <!-- ÉTAPE 1 -->
+        <div id="step-1">
+            <h2 style="font-size:23px; font-weight:700; margin-bottom:28px; padding:0 32px;">Créer votre compte</h2>
+            <div style="display:flex; flex-direction:column; gap:20px; padding:0 32px;">
+                <div class="input-wrapper">
+                    <input type="text" class="input-field" id="input-nom" placeholder=" " maxlength="50">
+                    <label class="input-label" for="input-nom">Nom</label>
+                    <div id="nom-counter" style="position:absolute; right:12px; top:50%; transform:translateY(-50%); font-size:13px; color:#71767b;">0/50</div>
+                </div>
+                <div class="input-wrapper">
+                    <input type="email" class="input-field" id="input-email" placeholder=" ">
+                    <label class="input-label" for="input-email">E‑mail</label>
+                </div>
+                <div class="input-wrapper">
+                    <input type="text" class="input-field" id="input-username" placeholder=" " maxlength="20">
+                    <label class="input-label" for="input-username">Nom d'utilisateur</label>
+                    <div id="username-counter" style="position:absolute; right:12px; top:50%; transform:translateY(-50%); font-size:13px; color:#71767b;">0/20</div>
+                </div>
+                <div class="input-wrapper">
+                    <input type="password" class="input-field" id="input-password" placeholder=" ">
+                    <label class="input-label" for="input-password">Mot de passe</label>
+                </div>
+                <div>
+                    <h3 style="font-size:15px; font-weight:700; margin-bottom:4px;">Date de naissance</h3>
+                    <p style="font-size:14px; color:#71767b; margin-bottom:16px;">Cette information ne sera pas affichée publiquement. Confirmez votre âge, même si ce compte est pour une entreprise, un animal de compagnie ou autre chose.</p>
+                    <div style="display:flex; gap:12px;">
+                        <div class="input-wrapper select-wrapper" style="flex:2;">
+                            <select class="input-field" id="select-mois" style="padding-top:20px;">
+                                <option value="" disabled selected></option>
+                                <option value="1">Janvier</option><option value="2">Février</option><option value="3">Mars</option>
+                                <option value="4">Avril</option><option value="5">Mai</option><option value="6">Juin</option>
+                                <option value="7">Juillet</option><option value="8">Août</option><option value="9">Septembre</option>
+                                <option value="10">Octobre</option><option value="11">Novembre</option><option value="12">Décembre</option>
+                            </select>
+                            <label class="input-label label-fixed" for="select-mois">Mois</label>
+                        </div>
+                        <div class="input-wrapper select-wrapper" style="flex:1;">
+                            <select class="input-field" id="select-jour" style="padding-top:20px;">
+                                <option value="" disabled selected></option>
+                            </select>
+                            <label class="input-label label-fixed" for="select-jour">Jour</label>
+                        </div>
+                        <div class="input-wrapper select-wrapper" style="flex:1.2;">
+                            <select class="input-field" id="select-annee" style="padding-top:20px;">
+                                <option value="" disabled selected></option>
+                            </select>
+                            <label class="input-label label-fixed" for="select-annee">Année</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="padding:0 32px; margin-top:64px;">
+                <button class="btn-suivant disabled" id="btn-suivant" disabled>Suivant</button>
+            </div>
+        </div>
+
+        <!-- ÉTAPE 2 -->
+        <div id="step-2" class="hidden">
+            <div style="display:flex; align-items:center; margin-bottom:20px; padding:0 8px;">
+                <button class="btn-retour" id="btn-retour-step1" style="margin-right:16px;">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="#e7e9ea">
+                        <path d="M7.414 13l5.043 5.04-1.414 1.42L3.586 12l7.457-7.46 1.414 1.42L7.414 11H21v2H7.414z"/>
+                    </svg>
+                </button>
+                <span class="step-text">Étape 2 sur 2</span>
+            </div>
+            <h2 style="font-size:23px; font-weight:700; margin-bottom:20px; padding:0 32px;">Créer votre compte</h2>
+            <div style="display:flex; flex-direction:column; gap:16px; padding:0 32px;">
+                <div class="input-wrapper">
+                    <input type="text" class="input-field recap-field" id="recap-nom" readonly placeholder=" ">
+                    <label class="input-label label-fixed">Nom</label>
+                </div>
+                <div class="input-wrapper">
+                    <input type="text" class="input-field recap-field" id="recap-email" readonly placeholder=" ">
+                    <label class="input-label label-fixed">E‑mail</label>
+                </div>
+                <div class="input-wrapper">
+                    <input type="text" class="input-field recap-field" id="recap-username" readonly placeholder=" ">
+                    <label class="input-label label-fixed">Nom d'utilisateur</label>
+                </div>
+                <div class="input-wrapper">
+                    <input type="text" class="input-field recap-field" id="recap-date" readonly placeholder=" ">
+                    <label class="input-label label-fixed">Date de naissance</label>
+                </div>
+            </div>
+            <p class="legal-text-modal" style="padding:0 32px; margin-top:24px;">
+                En vous inscrivant, vous acceptez les 
+                <a href="#" class="link-blue">Conditions d'utilisation</a>, la 
+                <a href="#" class="link-blue">Politique de confidentialité</a> et l'
+                <a href="#" class="link-blue">Utilisation des cookies</a>. 
+                X peut utiliser vos coordonnées, y compris votre adresse e‑mail et votre numéro de téléphone, aux fins décrites dans notre Politique de confidentialité.
+                <a href="#" class="link-blue">En savoir plus</a>
+            </p>
+            <div style="padding:0 32px; margin-top:32px;">
+                <button class="btn-inscrire" id="btn-inscrire">S'inscrire</button>
+            </div>
+        </div>
+
+        <!-- ÉTAPE SUCCÈS -->
+        <div id="step-success" class="hidden">
+            <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; padding:48px 32px; text-align:center;">
+                <div class="success-icon" style="margin-bottom:24px;">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="#fff">
+                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                    </svg>
+                </div>
+                <h2 style="font-size:23px; font-weight:700; margin-bottom:12px;">Bienvenue sur X !</h2>
+                <p style="font-size:15px; color:#71767b; margin-bottom:32px;">Votre compte a été créé avec succès.</p>
+                <button class="btn-blue" id="btn-continuer" style="width:100%; max-width:300px;">Continuer</button>
+            </div>
+        </div>
+    </div>
+</div>
+  
